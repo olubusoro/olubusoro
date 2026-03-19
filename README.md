@@ -1,6 +1,7 @@
 🚀 About Me
 
 Hi, I'm olubusoro! I'm a developer passionate about building Web and MObile Apps. I love turning complex problems into simple, elegant code.
+
 🛠 Tools & Technologies
 
     Languages: Python, JavaScript, React Native, Java
@@ -32,4 +33,4 @@ Hi, I'm olubusoro! I'm a developer passionate about building Web and MObile Apps
 My best ideas usually arrive at 2:00 AM, right when I’ve finally decided to go to sleep.
 
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=olubusoro&show_icons=true&theme=radical)
+
